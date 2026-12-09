@@ -77,16 +77,16 @@ export default function Art() {
     <>
       {/* SOCIAL SCIENCES */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Social Sciences
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Explore social science subjects to understand society, history,
           culture, governance, geography, and human behavior deeply.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {subjects.map((subject, index) => (
             <div
               key={index}
@@ -106,7 +106,7 @@ export default function Art() {
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -128,16 +128,16 @@ export default function Art() {
       </section>
       {/* ECONOMICS & SOCIETY */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Economics & Society
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Learn how economic systems and social structures work together to
           shape modern societies and global development.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Economics",
@@ -168,7 +168,7 @@ export default function Art() {
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -190,16 +190,16 @@ export default function Art() {
       </section>
       {/* PSYCHOLOGY & PHILOSOPHY */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Psychology & Philosophy
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Understand human thinking, emotions, behavior, and explore deep
           questions about life, knowledge, and human existence.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Psychology",
@@ -230,7 +230,7 @@ export default function Art() {
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -252,17 +252,17 @@ export default function Art() {
       </section>
       {/* LANGUAGES & LITERATURE */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Languages & Literature
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Explore language, storytelling, poetry, and classic literary works
           that shaped cultures, creativity, and human expression across
           generations.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "English Literature",
@@ -298,7 +298,7 @@ export default function Art() {
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -320,16 +320,16 @@ export default function Art() {
       </section>
       {/* CREATIVE & PERFORMING ARTS */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Creative & Performing Arts
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Discover creativity through visual arts, music, performance, media,
           cultural heritage, and communication studies.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Fine Arts",
@@ -380,7 +380,7 @@ export default function Art() {
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"

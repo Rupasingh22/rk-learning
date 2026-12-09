@@ -13,19 +13,19 @@ export default function Dashboard() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-blue-900">
-      <div className="bg-white p-8 rounded-xl shadow-xl w-[400px] text-center">
+    <div className="min-h-screen flex items-center justify-center bg-blue-900 px-4 py-8">
+      <div className="bg-white p-6 sm:p-8 rounded-xl shadow-xl w-[90%] max-w-[400px] text-center">
         <img
           src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
           alt="profile"
           className="w-24 h-24 mx-auto mb-4"
         />
 
-        <h1 className="text-2xl font-bold text-gray-800">
+        <h1 className="text-2xl font-bold text-gray-800 break-words">
           {user?.name}
         </h1>
 
-        <p className="text-gray-600 mt-2">
+        <p className="text-gray-600 mt-2 break-words">
           {user?.email}
         </p>
 

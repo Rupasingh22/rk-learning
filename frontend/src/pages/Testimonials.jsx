@@ -49,8 +49,8 @@ const Testimonials = () => {
   return (
     <>
       {/* TESTIMONIAL SECTION */}
-      <section className="py-16 bg-white">
-        <h2 className="text-3xl md:text-4xl font-extrabold text-blue-900 text-center mb-12 underline">
+      <section className="py-16 bg-white overflow-hidden">
+        <h2 className="text-3xl md:text-4xl font-extrabold text-blue-900 text-center mb-12 underline px-4">
           What Our Students Say
         </h2>
       {/* First Row: Right to Left */}
@@ -63,7 +63,7 @@ const Testimonials = () => {
           {continuousTestimonials.map((t, i) => (
             <div
               key={`r1-${i}`}
-              className="min-w-[300px] bg-blue-50 rounded-lg p-6 shadow-md border border-blue-200"
+              className="min-w-[260px] sm:min-w-[300px] bg-blue-50 rounded-lg p-6 shadow-md border border-blue-200"
             >
               <p className="text-gray-800 mb-4">“{t.text}”</p>
               <div className="flex items-center space-x-3">
@@ -92,7 +92,7 @@ const Testimonials = () => {
           {continuousTestimonials.map((t, i) => (
             <div
               key={`r2-${i}`}
-              className="min-w-[300px] bg-blue-50 rounded-lg p-6 shadow-md border border-blue-200"
+              className="min-w-[260px] sm:min-w-[300px] bg-blue-50 rounded-lg p-6 shadow-md border border-blue-200"
             >
               <p className="text-gray-800 mb-4">“{t.text}”</p>
               <div className="flex items-center space-x-3">

@@ -69,23 +69,23 @@ const Services = () => {
     <>
       {/* HERO SECTION */}
       <section
-        className="w-full h-[80vh] bg-cover bg-center relative flex items-center justify-center"
+        className="w-full min-h-[55vh] sm:min-h-[65vh] md:h-[80vh] py-12 md:py-0 bg-cover bg-center relative flex items-center justify-center"
         style={{ backgroundImage: `url(${heroImg})` }}
       >
         <div className="absolute inset-0 bg-black/60"></div>
 
-        <h1 className="relative text-yellow-300 text-4xl md:text-6xl font-bold text-center px-4">
+        <h1 className="relative text-yellow-300 text-3xl sm:text-4xl md:text-6xl font-bold text-center px-4">
           {displayText}
         </h1>
       </section>
 
       {/* INTERACTIVE ONLINE COURSES */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Interactive Online Courses
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-4">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-4">
           {courses.map((course, index) => (
             <div
               key={index}
@@ -122,7 +122,7 @@ const Services = () => {
 
       {/* EXPERT INSTRUCTOR GUIDANCE */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Expert Instructor Guidance
         </h2>
 
@@ -222,11 +222,11 @@ const Services = () => {
       </section>
       {/* LEARN ANYTIME, ANYWHERE */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Learn Anytime, Anywhere
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
           {/* YOUTUBE */}
           <div
             data-aos="fade-up"
@@ -323,7 +323,7 @@ const Services = () => {
       </section>
       {/* CERTIFICATION AFTER COURSE COMPLETION */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Certification After Course Completion
         </h2>
 
@@ -376,11 +376,11 @@ const Services = () => {
       </section>
       {/* COMMUNITY LEARNING & DISCUSSION */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Community Learning & Discussion
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {/* Discussion Forum */}
           <div
             data-aos="fade-up"
@@ -457,11 +457,11 @@ const Services = () => {
       </section>
       {/* LIVE ONLINE CLASSES */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Live Online Classes
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
           {/* Class 1 */}
           <div
             data-aos="fade-up"
@@ -601,11 +601,11 @@ const Services = () => {
       </section>
       {/* STUDY NOTES & LEARNING MATERIALS */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Study Notes & Learning Materials
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
           {/* PDF Notes */}
           <div
             data-aos="fade-up"
@@ -704,11 +704,11 @@ const Services = () => {
       </section>
       {/* RECORDED LECTURES */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Recorded Lectures
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {/* Lecture 1 */}
           <div
             data-aos="fade-up"
@@ -814,11 +814,11 @@ const Services = () => {
       </section>
       {/* SPECIAL COURSE OFFERS */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Special Learning Offers
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {/* Offer 1 */}
           <div
             data-aos="fade-up"
@@ -906,11 +906,11 @@ const Services = () => {
       </section>
       {/* PRIZES & ACHIEVEMENTS */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Prizes & Achievements
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
           {/* Prize 1 */}
           <div
             data-aos="fade-up"

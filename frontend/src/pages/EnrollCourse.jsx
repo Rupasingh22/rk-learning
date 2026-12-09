@@ -21,7 +21,7 @@ const EnrollCourse = () => {
 
   return (
 <section className="py-16 bg-white min-h-screen">
-  <div className="max-w-4xl mx-auto px-6">
+  <div className="max-w-4xl mx-auto px-4 sm:px-6">
 
     <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
       Course Enrollment
@@ -30,8 +30,8 @@ const EnrollCourse = () => {
     <div className="bg-blue-50 border border-blue-200 rounded-2xl shadow-lg overflow-hidden">
 
       {/* Top Banner */}
-      <div className="bg-blue-900 text-white p-8">
-        <h3 className="text-3xl font-bold mb-2">
+      <div className="bg-blue-900 text-white p-6 sm:p-8">
+        <h3 className="text-2xl sm:text-3xl font-bold mb-2">
           Join Our Learning Program
         </h3>
         <p className="text-blue-100">
@@ -40,7 +40,7 @@ const EnrollCourse = () => {
       </div>
 
       {/* Form */}
-      <form className="p-8 grid grid-cols-1 md:grid-cols-2 gap-6 border-yellow-400 border-2">
+      <form className="p-5 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6 border-yellow-400 border-2">
 
         <div>
           <label className="block text-blue-900 font-semibold mb-2">

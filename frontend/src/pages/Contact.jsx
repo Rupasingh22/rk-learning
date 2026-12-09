@@ -5,14 +5,14 @@ const Contact = () => {
   return (
     <section className="py-16 bg-white">
       {/* Heading */}
-      <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+      <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
         Contact Us
       </h2>
 
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-2 px-6">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-2 px-4 sm:px-6">
         
         {/* LEFT SIDE CONTACT INFO */}
-        <div className="bg-blue-50 p-8 rounded-xl shadow-md border border-blue-200">
+        <div className="bg-blue-50 p-6 sm:p-8 rounded-xl shadow-md border border-blue-200">
           <h3 className="text-2xl font-bold text-blue-900 mb-6">
             Get In Touch
           </h3>
@@ -38,9 +38,9 @@ const Contact = () => {
               <div className="bg-cyan-500 text-white p-4 rounded-md">
                 <FaEnvelope />
               </div>
-              <div>
+              <div className="min-w-0">
                 <h4 className="font-bold text-blue-900">Email</h4>
-                <p className="text-gray-600">rupasingh10456@gmail.com</p>
+                <p className="text-gray-600 break-all sm:break-normal">rupasingh10456@gmail.com</p>
               </div>
             </div>
 
@@ -57,7 +57,7 @@ const Contact = () => {
         </div>
 
         {/* RIGHT SIDE CONTACT FORM */}
-        <div className="bg-blue-50 p-8 rounded-xl shadow-md border border-blue-200">
+        <div className="bg-blue-50 p-6 sm:p-8 rounded-xl shadow-md border border-blue-200">
           <h3 className="text-2xl font-bold text-blue-900 mb-6">
             Send Us A Message
           </h3>

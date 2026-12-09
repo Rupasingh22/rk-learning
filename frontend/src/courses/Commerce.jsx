@@ -45,14 +45,14 @@ export default function Commerce() {
     <>
       {/* Programming & Development */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Learn Commerece Courses
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
 Gain essential knowledge of commerce, finance, business, and economics through industry-focused courses. Build a strong understanding of financial management, accounting principles, business strategies, and market dynamics to prepare for academic success and professional growth.        </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Accountancy",
@@ -133,7 +133,7 @@ Gain essential knowledge of commerce, finance, business, and economics through i
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"

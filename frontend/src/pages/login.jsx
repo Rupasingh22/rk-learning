@@ -37,10 +37,10 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-yellow-400 relative">
+    <div className="min-h-screen flex items-center justify-center bg-yellow-400 relative px-4 py-8">
       <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-blue-600 opacity-90"></div>
 
-      <div className="relative bg-blue-800/80 backdrop-blur-md p-10 rounded-xl shadow-2xl w-[90%] max-w-md text-center">
+      <div className="relative bg-blue-800/80 backdrop-blur-md p-6 sm:p-10 rounded-xl shadow-2xl w-[90%] max-w-md text-center">
         <h2 className="text-2xl font-bold text-white mb-6">LOGIN</h2>
 
         <form onSubmit={handleSubmit}>

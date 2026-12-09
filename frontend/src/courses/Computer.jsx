@@ -45,14 +45,14 @@ export default function Computer() {
     <>
       {/* Programming & Development */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Programming & Development
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
 Build a strong foundation in computer science by mastering the fundamental concepts that drive modern software, applications, and computing systems. Learn how computers process information, solve complex problems, and power the technologies that shape our digital world.        </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Programming (C, Java, Python, JavaScript)",
@@ -88,7 +88,7 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -111,16 +111,16 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
       {/* Core Computer Science */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Core Computer Science
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Understand the core concepts of computer science that power modern
           computing systems and software.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Data Structures & Algorithms",
@@ -161,7 +161,7 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -184,16 +184,16 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
       {/* Data & Databases */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Data & Databases
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Learn how data is stored, managed, analyzed, and transformed into
           meaningful insights.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Database Management System (DBMS)",
@@ -229,7 +229,7 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -252,16 +252,16 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
       {/* Artificial Intelligence */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Artificial Intelligence
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Explore intelligent systems that simulate human learning and
           decision-making abilities.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Artificial Intelligence",
@@ -292,7 +292,7 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"
@@ -315,16 +315,16 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
       {/* Modern Technologies */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Modern Technologies
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Discover advanced technologies shaping the future of computing and
           digital innovation.
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Cyber Security",
@@ -365,7 +365,7 @@ Build a strong foundation in computer science by mastering the fundamental conce
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"

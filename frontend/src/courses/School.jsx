@@ -45,11 +45,11 @@ export default function Competitive() {
     <>
       {/* Programming & Development */}
       <section className="py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-4 underline px-4">
           Learn School Courses
         </h2>
 
-        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+        <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12 px-6">
           Develop essential knowledge and critical thinking skills through a
           well-structured curriculum covering Mathematics, Science, English,
           Social Studies, and other core subjects. Our courses help students
@@ -57,7 +57,7 @@ export default function Competitive() {
           prepare confidently for higher education.{" "}
         </p>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
           {[
             {
               name: "Middle School",
@@ -133,7 +133,7 @@ export default function Competitive() {
 
                 <p className="text-gray-600 text-sm mb-5">{subject.desc}</p>
 
-                <div className="flex justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                   <button
                     onClick={() => joinCourse(subject.name)}
                     className="bg-cyan-500 text-white px-5 py-2 rounded-md hover:bg-blue-900 transition"

@@ -167,12 +167,12 @@ const Home = () => {
     <>
       {/* HERO SECTION */}
       <section
-        className="w-full h-[80vh] bg-cover bg-center relative flex items-center justify-center"
+        className="w-full min-h-[55vh] sm:min-h-[65vh] md:h-[80vh] py-12 md:py-0 bg-cover bg-center relative flex items-center justify-center"
         style={{ backgroundImage: `url(${bgImg})` }}
       >
         <div className="absolute inset-0 bg-black/50"></div>
 
-        <p className="relative text-yellow-300 text-4xl md:text-6xl max-w-4xl text-center px-4 font-bold leading-relaxed">
+        <p className="relative text-yellow-300 text-2xl sm:text-4xl md:text-6xl max-w-4xl text-center px-4 font-bold leading-relaxed">
           {displayText}
         </p>
       </section>
@@ -192,7 +192,7 @@ const Home = () => {
             <p className="text-cyan-500 font-semibold tracking-widest mb-2">
               ABOUT US
             </p>
-            <h2 className="text-4xl font-bold text-blue-900 mb-6 underline">
+            <h2 className="text-3xl md:text-4xl font-bold text-blue-900 mb-6 underline">
               Welcome to eLEARNING
             </h2>
 
@@ -239,17 +239,17 @@ const Home = () => {
 
       {/* OUR FACILITIES */}
       <section className="w-full py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Our Facilities
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 px-4">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-4">
           {features.map((item, index) => (
             <div
               key={index}
               data-aos="fade-up"
               data-aos-delay={index * 200} // Staggered animation
-              className="bg-blue-50 rounded-lg p-10 text-center shadow-md border border-blue-400
+              className="bg-blue-50 rounded-lg p-6 sm:p-8 lg:p-10 text-center shadow-md border border-blue-400
                    transition-transform duration-200 ease-out transform hover:scale-105 hover:bg-yellow-400 hover:shadow-xl"
             >
               {/* Icon */}
@@ -270,11 +270,11 @@ const Home = () => {
       </section>
       {/* POPULAR COURSES */}
       <section className="w-full py-16 bg-white">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold text-blue-900 mb-12 underline px-4">
           Our Popular Courses
         </h2>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 px-4">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 px-4">
           {courses.map((course, index) => (
             <div
               key={course.id}
@@ -290,15 +290,15 @@ const Home = () => {
                   alt="course"
                 />
                 {/* Buttons */}
-                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex space-x-3">
+                <div className="absolute bottom-3 left-0 w-full px-3 flex justify-center gap-2 sm:gap-3">
                   <Link to="/courses">
-                    <button className="bg-cyan-500 text-white px-8 py-2 rounded-md font-medium hover:bg-yellow-400 transition whitespace-nowrap">
+                    <button className="bg-cyan-500 text-white px-4 sm:px-5 lg:px-8 py-2 rounded-md font-medium hover:bg-yellow-400 transition whitespace-nowrap">
                       Read More
                     </button>
                   </Link>
 
                   <Link to="/courses">
-                    <button className="bg-cyan-500 text-white px-8 py-2 rounded-md font-medium hover:bg-yellow-400 transition whitespace-nowrap">
+                    <button className="bg-cyan-500 text-white px-4 sm:px-5 lg:px-8 py-2 rounded-md font-medium hover:bg-yellow-400 transition whitespace-nowrap">
                       Join Now
                     </button>
                   </Link>
@@ -329,11 +329,11 @@ const Home = () => {
 
       {/* INSTRUCTORS */}
       <section className="py-16 bg-white" id="instructors">
-        <div className="text-center mb-12" data-aos="fade-up">
+        <div className="text-center mb-12 px-4" data-aos="fade-up">
           <h3 className="text-yellow-500 font-semibold tracking-widest">
             INSTRUCTORS
           </h3>
-          <h2 className="text-4xl font-bold text-blue-900 underline">
+          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 underline">
             Expert Instructors
           </h2>
         </div>
@@ -358,7 +358,7 @@ const Home = () => {
               <img src={image} alt="" className="w-full h-72 object-cover" />
 
               {/* Social Icons */}
-              <div className="flex justify-center space-x-4 bg-white -mt-6 py-3">
+              <div className="flex justify-center space-x-3 sm:space-x-4 bg-white -mt-6 py-3">
                 <a
                   href="https://facebook.com/yourprofile"
                   target="_blank"
@@ -403,11 +403,11 @@ const Home = () => {
       </section>
       {/* COURSE CATEGORY SECTION */}
       <section className="py-16 bg-white" id="categories">
-        <div className="text-center mb-12" data-aos="fade-up">
+        <div className="text-center mb-12 px-4" data-aos="fade-up">
           <h3 className="text-yellow-500 font-semibold tracking-widest">
             CATEGORIES
           </h3>
-          <h2 className="text-4xl font-bold text-blue-900 underline">
+          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 underline">
             Top Course Categories
           </h2>
         </div>
@@ -431,13 +431,13 @@ const Home = () => {
               key={index}
               data-aos="fade-up"
               data-aos-delay={index * 150}
-              className="bg-blue-50 shadow-md rounded-xl p-8 border border-blue-100 text-center transition-all duration-500 hover:scale-105 hover:bg-yellow-300 hover:shadow-xl cursor-pointer"
+              className="bg-blue-50 shadow-md rounded-xl p-6 sm:p-8 border border-blue-100 text-center transition-all duration-500 hover:scale-105 hover:bg-yellow-300 hover:shadow-xl cursor-pointer"
             >
               <div className="w-20 h-20 mx-auto bg-cyan-500 text-white rounded-full flex items-center justify-center text-3xl font-bold shadow-md">
                 {cat.title.charAt(0)}
               </div>
 
-              <h3 className="text-xl font-bold text-blue-900 mt-4">
+              <h3 className="text-xl font-bold text-blue-900 mt-4 break-words">
                 {cat.title}
               </h3>
               <p className="text-gray-600 mt-1">{cat.count}</p>
@@ -447,16 +447,16 @@ const Home = () => {
       </section>
       {/* OUR PLATFORM SECTION */}
       <section className="py-16 bg-white" id="platforms">
-        <div className="text-center mb-12" data-aos="fade-up">
+        <div className="text-center mb-12 px-4" data-aos="fade-up">
           <h3 className="text-yellow-500 font-semibold tracking-widest">
             OUR PLATFORM
           </h3>
-          <h2 className="text-4xl font-bold text-blue-900 underline">
+          <h2 className="text-3xl md:text-4xl font-bold text-blue-900 underline">
             Learn Anywhere, Anytime
           </h2>
         </div>
 
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6 ">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-10 px-6 ">
           {/* YouTube */}
           <div
             data-aos="fade-up"

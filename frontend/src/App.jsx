@@ -26,10 +26,10 @@ import EnrollCourse from "./pages/EnrollCourse";
 function App() {
   return (
     <Router>
-      <div className="min-h-screen w-screen flex flex-col">
+      <div className="min-h-screen w-full overflow-x-hidden flex flex-col">
         <Header />
 
-        <main className="flex-grow pt-20">
+        <main className="flex-grow pt-[72px] lg:pt-20">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/services" element={<Services />} />
