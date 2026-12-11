@@ -19,7 +19,7 @@ import School from "./courses/School";
 import Skill from "./courses/Skill";
 import Login from "./pages/login";
 import Register from "./pages/Register";
-import Dashboard from "./pages/Dashboard";
+import Dashboard from "./pages/dashboard";
 import EnrollCourse from "./pages/EnrollCourse";
 
 
